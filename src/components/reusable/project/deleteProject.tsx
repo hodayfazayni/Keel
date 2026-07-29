@@ -1,0 +1,76 @@
+"use client";
+
+import { useState } from "react";
+import { useRouter } from "next/navigation";
+import {
+  AlertDialog,
+  AlertDialogTrigger,
+  AlertDialogContent,
+  AlertDialogHeader,
+  AlertDialogTitle,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogCancel,
+  AlertDialogAction,
+} from "@/components/ui/alert-dialog";
+import { Button } from "@/components/ui/button";
+import { Trash2 } from "lucide-react";
+import { deleteProject } from "@/utils/projects";
+
+export function DeleteProjectButton({
+  projectId,
+  slug,
+  projectName,
+}: {
+  projectId: string;
+  slug: string;
+  projectName: string;
+}) {
+  const router = useRouter();
+  const [isDeleting, setIsDeleting] = useState(false);
+  const [error, setError] = useState("");
+
+  async function handleConfirmDelete() {
+    setIsDeleting(true);
+    setError("");
+
+    const result = await deleteProject(projectId, slug);
+
+    setIsDeleting(false);
+
+    if (!result.success) {
+      return;
+    }
+
+    router.refresh();
+  }
+
+  return (
+    <AlertDialog>
+      <AlertDialogTrigger
+        render={
+          <Button variant="ghost" size="icon" title="delete project">
+            <Trash2 className="h-4 w-4" />
+          </Button>
+        }
+      />
+      <AlertDialogContent>
+        <AlertDialogHeader>
+          <AlertDialogTitle>delete project"{projectName}"?</AlertDialogTitle>
+          <AlertDialogDescription>
+            you can't restore a deleted project
+          </AlertDialogDescription>
+        </AlertDialogHeader>
+
+        {error && <p className="text-sm text-destructive">{error}</p>}
+
+        <AlertDialogFooter>
+          <AlertDialogCancel>cancel</AlertDialogCancel>
+          <AlertDialogAction onClick={handleConfirmDelete} disabled={isDeleting}>
+            {isDeleting ? "deleting ..." : "delete"}
+          </AlertDialogAction>
+        </AlertDialogFooter>
+      </AlertDialogContent>
+    </AlertDialog>
+  );
+}
