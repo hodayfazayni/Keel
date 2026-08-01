@@ -23,13 +23,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Keel",
     description: "Keel app for managing your projects and tasks with your team.",
-    url: "https://keelapp.vercel.app",
+    url: "https://keel-lake.vercel.app",
     siteName: "Keel",
     images: [{ url: "/og-image.png", width: 1200, height: 630 }],
     locale: "Moroccan Arabic",
     type: "website",
   },
-  
+
   icons: { icon: "/favicon.ico", apple: "/apple-touch-icon.png" }
 };
 
