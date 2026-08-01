@@ -1,0 +1,47 @@
+<svg width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Keel logo</title>
+  <desc>Blueprint-style logo for Keel: navy hull-keel mark on light paper with corner registration marks</desc>
+
+  <rect x="0" y="0" width="240" height="240" fill="#F4F1E9"/>
+
+  <g stroke="#C9C3B0" stroke-width="0.5" opacity="0.6">
+    <line x1="0" y1="30" x2="240" y2="30"/>
+    <line x1="0" y1="60" x2="240" y2="60"/>
+    <line x1="0" y1="90" x2="240" y2="90"/>
+    <line x1="0" y1="120" x2="240" y2="120"/>
+    <line x1="0" y1="150" x2="240" y2="150"/>
+    <line x1="0" y1="180" x2="240" y2="180"/>
+    <line x1="0" y1="210" x2="240" y2="210"/>
+    <line x1="30" y1="0" x2="30" y2="240"/>
+    <line x1="60" y1="0" x2="60" y2="240"/>
+    <line x1="90" y1="0" x2="90" y2="240"/>
+    <line x1="120" y1="0" x2="120" y2="240"/>
+    <line x1="150" y1="0" x2="150" y2="240"/>
+    <line x1="180" y1="0" x2="180" y2="240"/>
+    <line x1="210" y1="0" x2="210" y2="240"/>
+  </g>
+
+  <g stroke="#1B2A4A" stroke-width="2.5">
+    <line x1="18" y1="18" x2="18" y2="38"/>
+    <line x1="18" y1="18" x2="38" y2="18"/>
+    <line x1="222" y1="18" x2="222" y2="38"/>
+    <line x1="222" y1="18" x2="202" y2="18"/>
+    <line x1="18" y1="222" x2="18" y2="202"/>
+    <line x1="18" y1="222" x2="38" y2="222"/>
+    <line x1="222" y1="222" x2="222" y2="202"/>
+    <line x1="222" y1="222" x2="202" y2="222"/>
+  </g>
+
+  <g transform="translate(120,120)">
+    <path d="M -55 -8
+             L 55 -8
+             L 40 22
+             Q 0 42 -40 22
+             Z"
+          fill="none" stroke="#1B2A4A" stroke-width="3.5" stroke-linejoin="round"/>
+    <line x1="-55" y1="-8" x2="-70" y2="-8" stroke="#1B2A4A" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="0" y1="-8" x2="0" y2="-40" stroke="#1B2A4A" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="0" y1="-40" x2="20" y2="-40" stroke="#B5732A" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="-40" y1="8" x2="35" y2="8" stroke="#B5732A" stroke-width="2" stroke-dasharray="3 4"/>
+  </g>
+</svg>
