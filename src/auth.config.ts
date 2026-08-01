@@ -5,9 +5,14 @@ export const authConfig = {
   providers: [], 
   pages: { signIn: "/login" },
   callbacks: {
-    authorized({ auth, request }) {
+  authorized({ auth, request }) {
+    const publicPaths = ["/", "/login", "/register"];
+    const isPublic =
+      publicPaths.includes(request.nextUrl.pathname) ||
+      request.nextUrl.pathname.startsWith("/invite/");
 
-      return !!auth?.user;
-    },
+    if (isPublic) return true;
+    return !!auth?.user;
   },
+},
 } satisfies NextAuthConfig;

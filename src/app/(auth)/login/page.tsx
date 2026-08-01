@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import { signIn } from "next-auth/react"; 
 import { useRouter } from "next/navigation";
@@ -112,7 +113,7 @@ export default function LoginPage(){
               className="w-full gap-2"
               onClick={() => handleSocialSignIn("github")}
             >
-              <img src="/github.svg" alt="GitHub" className="w-4 h-4" /> Github
+              <Image src="/github.svg" alt="GitHub" width={16} height={16} /> Github
             </Button>
 
             <Button
@@ -121,7 +122,7 @@ export default function LoginPage(){
               className="w-full gap-2"
               onClick={() => handleSocialSignIn("google")}
             >
-              <img src="/google.svg" alt="Google" className="w-4 h-4" /> Google
+              <Image src="/google.svg" alt="Google" width={16} height={16} /> Google
             </Button>
           </div>
         </CardContent>
